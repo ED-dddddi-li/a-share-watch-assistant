@@ -1,0 +1,5 @@
+baostock>=0.9
+pandas>=2.0
+lark-oapi>=1.4      # 飞书机器人（不用飞书可以不装）
+pywinauto>=0.6.8    # 收盘自动导出当日成交（不用可以不装）
+pytest>=8

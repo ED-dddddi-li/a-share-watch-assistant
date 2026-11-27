@@ -1,0 +1,14 @@
+# 个人数据：券商导出、缓存、账户、日志、报告，都不要提交
+trades/
+reports/
+logs/
+quant/data/
+review/data/
+
+.venv/
+__pycache__/
+.pytest_cache/
+build/
+dist/
+*.spec
+*.exe
